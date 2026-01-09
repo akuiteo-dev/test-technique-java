@@ -8,6 +8,9 @@ Ce test technique, divisé en 3 parties a pour objectif de valider les compéten
 1. L'environnement de développement n'est pas imposé
 1. 2 librairies sont disponibles : TestNG et Guava. L'emploi d'une autre librairie est possible mais devra être justifié
 
+
+
+
 # Présentation des tests
 
 ## Test 1
